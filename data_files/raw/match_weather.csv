@@ -1,10 +1,4 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh
-2026-12-04,FC Bayern München,N/A,,,
-2026-12-05,1. FC Union Berlin,N/A,,,
-2026-12-05,Bayer 04 Leverkusen,N/A,,,
-2026-12-05,RB Leipzig,Snowy,0.6,0.0,5.9
-2026-12-05,SC Freiburg,N/A,,,
-2026-12-05,FC Augsburg,N/A,,,
 2026-12-05,Eintracht Frankfurt,N/A,,,
 2026-12-06,FC Schalke 04,N/A,,,
 2026-12-06,SV 07 Elversberg,N/A,,,
@@ -22,7 +16,7 @@ Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh
 2026-12-19,Bayer 04 Leverkusen,N/A,,,
 2026-12-19,1. FSV Mainz 05,N/A,,,
 2026-12-19,FC Augsburg,N/A,,,
-2026-12-19,RB Leipzig,Partly cloudy,4.4,0.0,11.0
+2026-12-19,RB Leipzig,Partly cloudy,5.8,0.0,16.3
 2026-12-20,SC Freiburg,N/A,,,
 2026-12-20,1. FC Union Berlin,N/A,,,
 2026-12-20,FC Schalke 04,N/A,,,
