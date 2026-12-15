@@ -1,9 +1,9 @@
 {
-  "accuracy": 0.4955,
-  "f1_macro": 0.407,
-  "log_loss": 0.9951,
-  "n_train": 2692,
-  "n_test": 674,
+  "accuracy": 0.4978,
+  "f1_macro": 0.4078,
+  "log_loss": 1.0182,
+  "n_train": 2786,
+  "n_test": 697,
   "feature_cols": [
     "HomeGoals_Avg_L5",
     "HomeConceded_Avg_L5",
