@@ -11,7 +11,9 @@ Requires:
     Sign up at https://the-odds-api.com/
 
 Credit-saving behaviour (applied unless --force):
-  1. If odds.csv is less than CACHE_TTL_HOURS old, return the cached file.
+  1. If odds.csv already covers a fixture inside the horizon window, reuse it.
+     (A mtime TTL cannot work in CI: every Actions run checks out fresh, so
+     every file's mtime is ~now and a stale cache would look fresh forever.)
   2. If upcoming_fixtures.csv has no games within FIXTURE_HORIZON_DAYS, skip.
 """
 
@@ -19,7 +21,6 @@ from __future__ import annotations
 
 import argparse
 import os
-from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
@@ -34,19 +35,43 @@ SPORT_KEY           = "soccer_germany_bundesliga"
 
 OUT_PATH            = "data_files/raw/odds.csv"
 FIXTURES_PATH       = "data_files/upcoming_fixtures.csv"
-CACHE_TTL_HOURS     = 12   # skip re-fetch if cache is younger than this
 FIXTURE_HORIZON_DAYS = 10  # skip fetch if no fixtures within this many days
 
 Path("data_files/raw").mkdir(parents=True, exist_ok=True)
 
 
+def _cache_covers_upcoming_fixtures() -> bool:
+    """Return True if the cached odds file already has rows inside the fixture horizon.
+
+    Joins on date only: The Odds API team names differ from the fixtures'
+    football-data.org names, but kickoff dates line up (Bundesliga kickoffs
+    never straddle a UTC/ET date boundary).
+    """
+    try:
+        odds = pd.read_csv(OUT_PATH)
+        fixtures = pd.read_csv(FIXTURES_PATH)
+    except Exception:
+        return False
+    if odds.empty or fixtures.empty or "Date" not in odds.columns:
+        return False
+    now = pd.Timestamp.now().normalize()
+    cutoff = now + pd.Timedelta(days=FIXTURE_HORIZON_DAYS)
+    fixture_dates = pd.to_datetime(fixtures.get("Date"), errors="coerce").dropna()
+    window = fixture_dates[(fixture_dates >= now) & (fixture_dates <= cutoff)]
+    if window.empty:
+        return False  # nothing soon; the horizon gate suppresses the fetch anyway
+    cached_dates = set(
+        pd.to_datetime(odds["Date"], errors="coerce").dropna().dt.strftime("%Y-%m-%d")
+    )
+    return any(d.strftime("%Y-%m-%d") in cached_dates for d in window)
+
+
 def _cache_is_fresh() -> bool:
-    """Return True if odds.csv exists and is younger than CACHE_TTL_HOURS."""
+    """Return True if odds.csv can be reused instead of hitting the API."""
     p = Path(OUT_PATH)
     if not p.exists():
         return False
-    age_hours = (datetime.now().timestamp() - p.stat().st_mtime) / 3600
-    return age_hours < CACHE_TTL_HOURS
+    return _cache_covers_upcoming_fixtures()
 
 
 def _has_upcoming_fixtures() -> bool:
@@ -81,13 +106,12 @@ def fetch_upcoming_odds(
     Returns a DataFrame with one row per game per bookmaker.
 
     Skips the API call (and returns cached data or empty DataFrame) when:
-      - force=False and odds.csv is younger than CACHE_TTL_HOURS, OR
+      - force=False and odds.csv already covers a fixture in the horizon, OR
       - force=False and no fixtures are scheduled within FIXTURE_HORIZON_DAYS.
     """
     if not force and _cache_is_fresh():
-        age_h = (datetime.now().timestamp() - Path(OUT_PATH).stat().st_mtime) / 3600
         print(
-            f"  Odds cache is {age_h:.1f}h old (TTL={CACHE_TTL_HOURS}h). "
+            "  Odds cache already covers an upcoming fixture. "
             "Skipping API call. Use --force to override."
         )
         return pd.read_csv(OUT_PATH)
@@ -151,7 +175,7 @@ def fetch_upcoming_odds(
     df = pd.DataFrame(rows)
     df = _add_implied_probabilities(df)
     df.to_csv(OUT_PATH, index=False)
-    print(f"  ✓ Odds for {len(games)} games, {len(df)} bookmaker rows → {OUT_PATH}")
+    print(f"  Odds for {len(games)} games, {len(df)} bookmaker rows -> {OUT_PATH}")
     return df
 
 
