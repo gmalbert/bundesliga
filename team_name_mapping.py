@@ -52,6 +52,13 @@ BUNDESLIGA_TEAM_MAP: dict[str, str] = {
     "1. FC Holstein Kiel":              "Holstein Kiel",
     "FC St. Pauli":                     "St Pauli",
     "FC St Pauli":                      "St Pauli",
+    # ── 2026-27 promoted clubs ───────────────────────────────────────────────
+    "SV 07 Elversberg":                 "Elversberg",
+    "SV Elversberg":                    "Elversberg",
+    "Elversberg":                       "Elversberg",
+    "SC Paderborn 07":                  "Paderborn",
+    "SC Paderborn":                     "Paderborn",
+    "Paderborn":                        "Paderborn",
     # ── FBref / Understat variants → co.uk short names ───────────────────────
     "Bayern Munich":                    "Bayern Munich",
     "Dortmund":                         "Dortmund",

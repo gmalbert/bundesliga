@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-15T02:26:51.863183+00:00",
+  "source_revision": null,
+  "league": {
+    "key": "bundesliga",
+    "display_name": "Bundesliga",
+    "theme": {
+      "primary": "#D20515",
+      "primary_dark": "#8A0410",
+      "sidebar": "#faf5f6",
+      "page": "#ffffff",
+      "border": "#e9dcdf",
+      "muted": "#6b7280"
+    },
+    "logo": "/data/logo.png",
+    "sidebar_logo": "/data/logo.png"
+  },
+  "pages": {
+    "overview": {
+      "url": "/data/overview.json",
+      "bytes": 22151,
+      "sha256": "6744dd22200b73626b3c35af1acac584bd03d740965207288786ba4aeeaef90c"
+    },
+    "predictions": {
+      "url": "/data/predictions.json",
+      "bytes": 203618,
+      "sha256": "767538449ea117305be91346280e7ad49c483a032cd704536cb5f2632aad6ea5"
+    },
+    "standings": {
+      "url": "/data/standings.json",
+      "bytes": 1992,
+      "sha256": "ccac5152e9c4eb2c88b6521de5c6a1d11cf68b7139ea74718202669e3e3ee9ad"
+    },
+    "statistics": {
+      "url": "/data/statistics.json",
+      "bytes": 799,
+      "sha256": "5dd28b9d14d3662485f0a67becdd50ce0cb1d7ce9076f9d49784f5fefb58e120"
+    },
+    "model-lab": {
+      "url": "/data/model-lab.json",
+      "bytes": 19,
+      "sha256": "9c9729d235cfd4897778afaf5651db6b7e91ca68f8c5d052d66de5e09734d668"
+    },
+    "raw-data": {
+      "url": "/data/raw-data.json",
+      "bytes": 449,
+      "sha256": "de2bbcc9241879f5062f7319df94c4be8cff4074f7856c0e35991b70955eeb38"
+    },
+    "teams": {
+      "url": "/data/teams.json",
+      "count": 30
+    }
+  }
+}

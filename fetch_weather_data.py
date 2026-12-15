@@ -49,17 +49,39 @@ STADIUM_COORDS: dict[str, tuple[float, float]] = {
     "Holstein Kiel":  (54.3384,  10.1318),   # Holstein-Stadion
     "Greuther Furth": (49.4766,  10.9897),   # Sportpark Ronhof
     "Ingolstadt":     (48.7744,  11.4333),   # Audi Sportpark
+    # 2026-27 promoted clubs
+    "Elversberg":     (49.3188,   7.1216),   # URSAPHARM-Arena an der Kaiserlinde
+    "Paderborn":      (51.7160,   8.7148),   # Home Deluxe Arena
 }
 
 # ── Helpers ────────────────────────────────────────────────────────────────
 
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
-DAILY_PARAMS  = "temperature_2m_max,precipitation_sum,windspeed_10m_max,weathercode"
+# Open-Meteo renamed `weathercode` → `weather_code` and `windspeed_10m_max` →
+# `wind_speed_10m_max`; the old names now 400 upstream.
+DAILY_PARAMS  = "temperature_2m_max,precipitation_sum,wind_speed_10m_max,weather_code"
+HOURLY_PARAMS = "relative_humidity_2m"
+
+# Open-Meteo forecasts reach ~16 days ahead; skip later dates instead of
+# letting the API 400. Those rows self-heal on a later nightly run.
+FORECAST_HORIZON_DAYS = 15
 
 
 def _get_coords(team: str) -> tuple[float, float] | None:
-    """Return (lat, lon) for a team, or None if not found."""
-    return STADIUM_COORDS.get(team) or STADIUM_COORDS.get(team.split()[0])
+    """Return (lat, lon) for a team, or None if not found.
+
+    Fixtures carry football-data.org full names ("FC Bayern München") while
+    STADIUM_COORDS is keyed by the football-data.co.uk short names, so the
+    lookup normalizes first.
+    """
+    from team_name_mapping import normalize_team_name
+
+    canonical = normalize_team_name(team)
+    return (
+        STADIUM_COORDS.get(canonical)
+        or STADIUM_COORDS.get(team)
+        or STADIUM_COORDS.get(canonical.split()[0])
+    )
 
 
 def _weather_description(code: int) -> str:
@@ -83,6 +105,8 @@ def _weather_description(code: int) -> str:
 
 def fetch_fixture_weather(home_team: str, match_date: str) -> dict:
     """Fetch single-day forecast for a fixture. Returns a weather dict."""
+    from datetime import date as _date, timedelta
+
     coords = _get_coords(home_team)
     if coords is None:
         return {
@@ -90,6 +114,26 @@ def fetch_fixture_weather(home_team: str, match_date: str) -> dict:
             "TempMaxC": None,
             "PrecipMM": None,
             "WindKmh": None,
+            "HumidityPct": None,
+        }
+
+    try:
+        match_day = _date.fromisoformat(str(match_date)[:10])
+    except ValueError:
+        return {
+            "WeatherDesc": "N/A",
+            "TempMaxC": None,
+            "PrecipMM": None,
+            "WindKmh": None,
+            "HumidityPct": None,
+        }
+    if match_day > _date.today() + timedelta(days=FORECAST_HORIZON_DAYS):
+        return {
+            "WeatherDesc": "N/A",
+            "TempMaxC": None,
+            "PrecipMM": None,
+            "WindKmh": None,
+            "HumidityPct": None,
         }
 
     lat, lon = coords
@@ -97,24 +141,58 @@ def fetch_fixture_weather(home_team: str, match_date: str) -> dict:
         "latitude":         lat,
         "longitude":        lon,
         "daily":            DAILY_PARAMS,
-        "timezone":         "Europe/Madrid",
+        "hourly":           HOURLY_PARAMS,
+        "timezone":         "Europe/Berlin",
         "start_date":       match_date,
         "end_date":         match_date,
     }
     try:
         resp = requests.get(FORECAST_URL, params=params, timeout=10)
         resp.raise_for_status()
-        data = resp.json().get("daily", {})
-        code = data.get("weathercode", [None])[0]
+        payload = resp.json()
+        data = payload.get("daily", {})
+        code = data.get("weather_code", [None])[0]
         return {
             "WeatherDesc": _weather_description(int(code)) if code is not None else "N/A",
             "TempMaxC":    data.get("temperature_2m_max", [None])[0],
             "PrecipMM":    data.get("precipitation_sum", [None])[0],
-            "WindKmh":     data.get("windspeed_10m_max", [None])[0],
+            "WindKmh":     data.get("wind_speed_10m_max", [None])[0],
+            "HumidityPct": _humidity_at_16h(payload.get("hourly", {})),
         }
     except Exception as exc:  # noqa: BLE001
-        print(f"  ⚠ Weather fetch failed for {home_team} on {match_date}: {exc}")
-        return {"WeatherDesc": "N/A", "TempMaxC": None, "PrecipMM": None, "WindKmh": None}
+        print(f"  WARNING: weather fetch failed for {home_team} on {match_date}: {exc}")
+        return {
+            "WeatherDesc": "N/A",
+            "TempMaxC": None,
+            "PrecipMM": None,
+            "WindKmh": None,
+            "HumidityPct": None,
+        }
+
+
+def _humidity_at_16h(hourly: dict) -> float | None:
+    """Relative humidity (%) at 16:00 local time, mirroring the shared core.
+
+    Kickoff-weather context matters more than a daily average; fall back to
+    the day's mean when the hourly series is missing.
+    """
+    times = hourly.get("time") or []
+    values = hourly.get("relative_humidity_2m") or []
+    if not times or not values or len(times) != len(values):
+        numeric = [float(v) for v in values if v is not None]
+        return round(sum(numeric) / len(numeric), 1) if numeric else None
+
+    target_idx, best_delta = 0, None
+    for i, stamp in enumerate(times):
+        try:
+            hour = int(str(stamp)[11:13])
+        except (ValueError, IndexError):
+            continue
+        delta = abs(hour - 16)
+        if best_delta is None or delta < best_delta:
+            target_idx, best_delta = i, delta
+    value = values[target_idx]
+    return round(float(value), 1) if value is not None else None
 
 
 def fetch_all_weather(
@@ -155,7 +233,7 @@ def fetch_all_weather(
 
     out_df = pd.DataFrame(rows)
     out_df.to_csv(out_path, index=False)
-    print(f"  Saved {len(out_df)} rows → {out_path}")
+    print(f"  Saved {len(out_df)} rows -> {out_path}")
 
 
 if __name__ == "__main__":
