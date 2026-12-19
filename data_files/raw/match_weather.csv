@@ -1,13 +1,12 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2026-12-18,FC Bayern München,Foggy,1.2,0.0,14.2,98.0
-2026-12-19,SV 07 Elversberg,Rainy,9.0,4.47,20.0,82.0
-2026-12-19,Bayer 04 Leverkusen,Rainy,8.6,3.3,24.5,84.0
-2026-12-19,1. FSV Mainz 05,Rainy,8.0,2.05,15.3,89.0
-2026-12-19,FC Augsburg,Rainy,5.7,0.2,8.9,87.0
-2026-12-19,RB Leipzig,Rainy,8.6,0.23,10.4,74.0
-2026-12-20,SC Freiburg,Partly cloudy,13.5,0.1,14.7,56.0
-2026-12-20,1. FC Union Berlin,Showers,7.0,8.0,6.4,96.0
-2026-12-20,FC Schalke 04,Rainy,9.1,0.3,19.1,76.0
+2026-12-19,SV 07 Elversberg,Rainy,8.6,6.6,20.0,83.0
+2026-12-19,Bayer 04 Leverkusen,Rainy,9.1,4.5,23.4,85.0
+2026-12-19,1. FSV Mainz 05,Showers,8.0,2.6,13.0,91.0
+2026-12-19,FC Augsburg,Rainy,5.2,0.1,6.1,87.0
+2026-12-19,RB Leipzig,Rainy,7.7,0.0,11.2,82.0
+2026-12-20,SC Freiburg,Rainy,11.2,7.83,10.5,68.0
+2026-12-20,1. FC Union Berlin,Rainy,5.5,0.88,7.9,95.0
+2026-12-20,FC Schalke 04,Partly cloudy,10.7,0.0,13.3,71.0
 2027-01-08,Borussia Dortmund,N/A,,,,
 2027-01-09,VfB Stuttgart,N/A,,,,
 2027-01-09,1. FC Köln,N/A,,,,
@@ -44,33 +43,42 @@ Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
 2027-01-24,Eintracht Frankfurt,N/A,,,,
 2027-01-24,Bayer 04 Leverkusen,N/A,,,,
 2027-01-24,TSG 1899 Hoffenheim,N/A,,,,
-2027-02-05,Eintracht Frankfurt,N/A,,,,
-2027-02-05,Borussia Mönchengladbach,N/A,,,,
-2027-02-05,FC Schalke 04,N/A,,,,
-2027-02-05,Hamburger SV,N/A,,,,
-2027-02-05,Bayer 04 Leverkusen,N/A,,,,
+2027-01-29,FC Augsburg,N/A,,,,
+2027-01-30,SV 07 Elversberg,N/A,,,,
+2027-01-30,1. FSV Mainz 05,N/A,,,,
+2027-01-30,RB Leipzig,N/A,,,,
+2027-01-30,SC Freiburg,N/A,,,,
+2027-01-30,FC Bayern München,N/A,,,,
+2027-01-31,1. FC Union Berlin,N/A,,,,
+2027-01-31,Borussia Dortmund,N/A,,,,
+2027-01-31,1. FC Köln,N/A,,,,
 2027-02-05,SV Werder Bremen,N/A,,,,
-2027-02-05,VfB Stuttgart,N/A,,,,
-2027-02-05,FC Bayern München,N/A,,,,
-2027-02-05,SC Paderborn 07,N/A,,,,
-2027-02-12,1. FC Köln,N/A,,,,
-2027-02-12,1. FSV Mainz 05,N/A,,,,
-2027-02-12,1. FC Union Berlin,N/A,,,,
+2027-02-06,Eintracht Frankfurt,N/A,,,,
+2027-02-06,Borussia Mönchengladbach,N/A,,,,
+2027-02-06,FC Schalke 04,N/A,,,,
+2027-02-06,Bayer 04 Leverkusen,N/A,,,,
+2027-02-06,VfB Stuttgart,N/A,,,,
+2027-02-06,Hamburger SV,N/A,,,,
+2027-02-07,FC Bayern München,N/A,,,,
+2027-02-07,SC Paderborn 07,N/A,,,,
 2027-02-12,SV 07 Elversberg,N/A,,,,
-2027-02-12,Borussia Dortmund,N/A,,,,
-2027-02-12,TSG 1899 Hoffenheim,N/A,,,,
-2027-02-12,SC Freiburg,N/A,,,,
-2027-02-12,FC Augsburg,N/A,,,,
-2027-02-12,RB Leipzig,N/A,,,,
+2027-02-13,1. FSV Mainz 05,N/A,,,,
+2027-02-13,1. FC Union Berlin,N/A,,,,
+2027-02-13,Borussia Dortmund,N/A,,,,
+2027-02-13,TSG 1899 Hoffenheim,N/A,,,,
+2027-02-13,RB Leipzig,N/A,,,,
+2027-02-13,1. FC Köln,N/A,,,,
+2027-02-14,FC Augsburg,N/A,,,,
+2027-02-14,SC Freiburg,N/A,,,,
 2027-02-19,FC Schalke 04,N/A,,,,
-2027-02-19,VfB Stuttgart,N/A,,,,
-2027-02-19,Borussia Mönchengladbach,N/A,,,,
-2027-02-19,SV Werder Bremen,N/A,,,,
-2027-02-19,Hamburger SV,N/A,,,,
-2027-02-19,Bayer 04 Leverkusen,N/A,,,,
-2027-02-19,Eintracht Frankfurt,N/A,,,,
-2027-02-19,FC Bayern München,N/A,,,,
-2027-02-19,SV 07 Elversberg,N/A,,,,
+2027-02-20,VfB Stuttgart,N/A,,,,
+2027-02-20,SV Werder Bremen,N/A,,,,
+2027-02-20,FC Bayern München,N/A,,,,
+2027-02-20,SV 07 Elversberg,N/A,,,,
+2027-02-20,Eintracht Frankfurt,N/A,,,,
+2027-02-21,Borussia Mönchengladbach,N/A,,,,
+2027-02-21,Hamburger SV,N/A,,,,
+2027-02-21,Bayer 04 Leverkusen,N/A,,,,
 2027-02-26,VfB Stuttgart,N/A,,,,
 2027-02-26,1. FC Köln,N/A,,,,
 2027-02-26,SC Freiburg,N/A,,,,

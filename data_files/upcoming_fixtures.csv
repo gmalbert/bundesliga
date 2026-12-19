@@ -1,5 +1,4 @@
 Date,Time,Matchday,HomeTeam,AwayTeam,Status
-2026-12-18,02:30 PM ET,14,FC Bayern München,SV Werder Bremen,TIMED
 2026-12-19,09:30 AM ET,14,SV 07 Elversberg,Hamburger SV,TIMED
 2026-12-19,09:30 AM ET,14,Bayer 04 Leverkusen,Eintracht Frankfurt,TIMED
 2026-12-19,09:30 AM ET,14,1. FSV Mainz 05,1. FC Köln,TIMED
@@ -44,33 +43,42 @@ Date,Time,Matchday,HomeTeam,AwayTeam,Status
 2027-01-24,09:30 AM ET,18,Eintracht Frankfurt,1. FC Union Berlin,TIMED
 2027-01-24,11:30 AM ET,18,Bayer 04 Leverkusen,SV 07 Elversberg,TIMED
 2027-01-24,01:30 PM ET,18,TSG 1899 Hoffenheim,1. FC Köln,TIMED
-2027-02-05,07:00 PM ET,20,Eintracht Frankfurt,1. FSV Mainz 05,SCHEDULED
-2027-02-05,07:00 PM ET,20,Borussia Mönchengladbach,SC Freiburg,SCHEDULED
-2027-02-05,07:00 PM ET,20,FC Schalke 04,1. FC Union Berlin,SCHEDULED
-2027-02-05,07:00 PM ET,20,Hamburger SV,RB Leipzig,SCHEDULED
-2027-02-05,07:00 PM ET,20,Bayer 04 Leverkusen,FC Augsburg,SCHEDULED
-2027-02-05,07:00 PM ET,20,SV Werder Bremen,1. FC Köln,SCHEDULED
-2027-02-05,07:00 PM ET,20,VfB Stuttgart,TSG 1899 Hoffenheim,SCHEDULED
-2027-02-05,07:00 PM ET,20,FC Bayern München,SV 07 Elversberg,SCHEDULED
-2027-02-05,07:00 PM ET,20,SC Paderborn 07,Borussia Dortmund,SCHEDULED
-2027-02-12,07:00 PM ET,21,1. FC Köln,Hamburger SV,SCHEDULED
-2027-02-12,07:00 PM ET,21,1. FSV Mainz 05,Borussia Mönchengladbach,SCHEDULED
-2027-02-12,07:00 PM ET,21,1. FC Union Berlin,FC Bayern München,SCHEDULED
-2027-02-12,07:00 PM ET,21,SV 07 Elversberg,FC Schalke 04,SCHEDULED
-2027-02-12,07:00 PM ET,21,Borussia Dortmund,VfB Stuttgart,SCHEDULED
-2027-02-12,07:00 PM ET,21,TSG 1899 Hoffenheim,SC Paderborn 07,SCHEDULED
-2027-02-12,07:00 PM ET,21,SC Freiburg,Eintracht Frankfurt,SCHEDULED
-2027-02-12,07:00 PM ET,21,FC Augsburg,SV Werder Bremen,SCHEDULED
-2027-02-12,07:00 PM ET,21,RB Leipzig,Bayer 04 Leverkusen,SCHEDULED
-2027-02-19,07:00 PM ET,22,FC Schalke 04,SC Freiburg,SCHEDULED
-2027-02-19,07:00 PM ET,22,VfB Stuttgart,SC Paderborn 07,SCHEDULED
-2027-02-19,07:00 PM ET,22,Borussia Mönchengladbach,1. FC Köln,SCHEDULED
-2027-02-19,07:00 PM ET,22,SV Werder Bremen,Borussia Dortmund,SCHEDULED
-2027-02-19,07:00 PM ET,22,Hamburger SV,TSG 1899 Hoffenheim,SCHEDULED
-2027-02-19,07:00 PM ET,22,Bayer 04 Leverkusen,1. FSV Mainz 05,SCHEDULED
-2027-02-19,07:00 PM ET,22,Eintracht Frankfurt,RB Leipzig,SCHEDULED
-2027-02-19,07:00 PM ET,22,FC Bayern München,FC Augsburg,SCHEDULED
-2027-02-19,07:00 PM ET,22,SV 07 Elversberg,1. FC Union Berlin,SCHEDULED
+2027-01-29,02:30 PM ET,19,FC Augsburg,Eintracht Frankfurt,TIMED
+2027-01-30,09:30 AM ET,19,SV 07 Elversberg,Borussia Mönchengladbach,TIMED
+2027-01-30,09:30 AM ET,19,1. FSV Mainz 05,Hamburger SV,TIMED
+2027-01-30,09:30 AM ET,19,RB Leipzig,SV Werder Bremen,TIMED
+2027-01-30,09:30 AM ET,19,SC Freiburg,SC Paderborn 07,TIMED
+2027-01-30,12:30 PM ET,19,FC Bayern München,FC Schalke 04,TIMED
+2027-01-31,09:30 AM ET,19,1. FC Union Berlin,Bayer 04 Leverkusen,TIMED
+2027-01-31,11:30 AM ET,19,Borussia Dortmund,TSG 1899 Hoffenheim,TIMED
+2027-01-31,01:30 PM ET,19,1. FC Köln,VfB Stuttgart,TIMED
+2027-02-05,02:30 PM ET,20,SV Werder Bremen,1. FC Köln,TIMED
+2027-02-06,09:30 AM ET,20,Eintracht Frankfurt,1. FSV Mainz 05,TIMED
+2027-02-06,09:30 AM ET,20,Borussia Mönchengladbach,SC Freiburg,TIMED
+2027-02-06,09:30 AM ET,20,FC Schalke 04,1. FC Union Berlin,TIMED
+2027-02-06,09:30 AM ET,20,Bayer 04 Leverkusen,FC Augsburg,TIMED
+2027-02-06,09:30 AM ET,20,VfB Stuttgart,TSG 1899 Hoffenheim,TIMED
+2027-02-06,12:30 PM ET,20,Hamburger SV,RB Leipzig,TIMED
+2027-02-07,09:30 AM ET,20,FC Bayern München,SV 07 Elversberg,TIMED
+2027-02-07,11:30 AM ET,20,SC Paderborn 07,Borussia Dortmund,TIMED
+2027-02-12,02:30 PM ET,21,SV 07 Elversberg,FC Schalke 04,TIMED
+2027-02-13,09:30 AM ET,21,1. FSV Mainz 05,Borussia Mönchengladbach,TIMED
+2027-02-13,09:30 AM ET,21,1. FC Union Berlin,FC Bayern München,TIMED
+2027-02-13,09:30 AM ET,21,Borussia Dortmund,VfB Stuttgart,TIMED
+2027-02-13,09:30 AM ET,21,TSG 1899 Hoffenheim,SC Paderborn 07,TIMED
+2027-02-13,09:30 AM ET,21,RB Leipzig,Bayer 04 Leverkusen,TIMED
+2027-02-13,12:30 PM ET,21,1. FC Köln,Hamburger SV,TIMED
+2027-02-14,09:30 AM ET,21,FC Augsburg,SV Werder Bremen,TIMED
+2027-02-14,11:30 AM ET,21,SC Freiburg,Eintracht Frankfurt,TIMED
+2027-02-19,02:30 PM ET,22,FC Schalke 04,SC Freiburg,TIMED
+2027-02-20,09:30 AM ET,22,VfB Stuttgart,SC Paderborn 07,TIMED
+2027-02-20,09:30 AM ET,22,SV Werder Bremen,Borussia Dortmund,TIMED
+2027-02-20,09:30 AM ET,22,FC Bayern München,FC Augsburg,TIMED
+2027-02-20,09:30 AM ET,22,SV 07 Elversberg,1. FC Union Berlin,TIMED
+2027-02-20,12:30 PM ET,22,Eintracht Frankfurt,RB Leipzig,TIMED
+2027-02-21,09:30 AM ET,22,Borussia Mönchengladbach,1. FC Köln,TIMED
+2027-02-21,11:30 AM ET,22,Hamburger SV,TSG 1899 Hoffenheim,TIMED
+2027-02-21,01:30 PM ET,22,Bayer 04 Leverkusen,1. FSV Mainz 05,TIMED
 2027-02-26,07:00 PM ET,23,VfB Stuttgart,Hamburger SV,SCHEDULED
 2027-02-26,07:00 PM ET,23,1. FC Köln,Eintracht Frankfurt,SCHEDULED
 2027-02-26,07:00 PM ET,23,SC Freiburg,Bayer 04 Leverkusen,SCHEDULED
