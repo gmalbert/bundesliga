@@ -1,12 +1,7 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2026-12-19,SV 07 Elversberg,Rainy,8.6,6.6,20.0,83.0
-2026-12-19,Bayer 04 Leverkusen,Rainy,9.1,4.5,23.4,85.0
-2026-12-19,1. FSV Mainz 05,Showers,8.0,2.6,13.0,91.0
-2026-12-19,FC Augsburg,Rainy,5.2,0.1,6.1,87.0
-2026-12-19,RB Leipzig,Rainy,7.7,0.0,11.2,82.0
-2026-12-20,SC Freiburg,Rainy,11.2,7.83,10.5,68.0
-2026-12-20,1. FC Union Berlin,Rainy,5.5,0.88,7.9,95.0
-2026-12-20,FC Schalke 04,Partly cloudy,10.7,0.0,13.3,71.0
+2026-12-20,SC Freiburg,Showers,10.3,1.3,9.8,63.0
+2026-12-20,1. FC Union Berlin,Showers,5.8,0.1,8.9,90.0
+2026-12-20,FC Schalke 04,Partly cloudy,11.0,0.0,11.9,71.0
 2027-01-08,Borussia Dortmund,N/A,,,,
 2027-01-09,VfB Stuttgart,N/A,,,,
 2027-01-09,1. FC Köln,N/A,,,,
