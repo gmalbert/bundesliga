@@ -19,11 +19,11 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2024-09-01,Bayern Munich,Freiburg,2,0,1.32,1.32
 2024-09-13,Dortmund,Heidenheim,4,2,2.31,1.32
 2024-09-14,Freiburg,Bochum,2,1,2.97,0.66
-2024-09-14,RB Leipzig,Union Berlin,0,0,0.99,0.99
-2024-09-14,M'gladbach,Stuttgart,1,3,2.31,2.31
-2024-09-14,Holstein Kiel,Bayern Munich,1,6,0.33,4.29
-2024-09-14,Wolfsburg,Ein Frankfurt,1,2,1.32,2.31
 2024-09-14,Hoffenheim,Leverkusen,1,4,1.65,2.64
+2024-09-14,M'gladbach,Stuttgart,1,3,2.31,2.31
+2024-09-14,RB Leipzig,Union Berlin,0,0,0.99,0.99
+2024-09-14,Wolfsburg,Ein Frankfurt,1,2,1.32,2.31
+2024-09-14,Holstein Kiel,Bayern Munich,1,6,0.33,4.29
 2024-09-15,Augsburg,St Pauli,3,1,3.3,0.99
 2024-09-15,Mainz,Werder Bremen,1,2,1.65,1.65
 2024-09-20,Augsburg,Mainz,2,3,2.97,0.99
@@ -45,47 +45,47 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2024-09-29,Holstein Kiel,Ein Frankfurt,2,4,1.65,3.3
 2024-09-29,Hoffenheim,Werder Bremen,3,4,1.65,3.3
 2024-10-04,Augsburg,M'gladbach,2,1,1.65,1.65
-2024-10-05,St Pauli,Mainz,0,3,1.32,1.32
-2024-10-05,Union Berlin,Dortmund,2,1,1.65,1.65
 2024-10-05,Bochum,Wolfsburg,1,3,1.65,1.65
 2024-10-05,Leverkusen,Holstein Kiel,2,2,2.31,1.32
+2024-10-05,Union Berlin,Dortmund,2,1,1.65,1.65
 2024-10-05,Werder Bremen,Freiburg,0,1,0.99,0.99
+2024-10-05,St Pauli,Mainz,0,3,1.32,1.32
 2024-10-06,Heidenheim,RB Leipzig,0,1,1.32,0.66
 2024-10-06,Ein Frankfurt,Bayern Munich,3,3,1.32,4.29
 2024-10-06,Stuttgart,Hoffenheim,1,1,2.31,1.65
 2024-10-18,Dortmund,St Pauli,2,1,2.31,0.99
-2024-10-19,Mainz,RB Leipzig,0,2,0.66,1.65
-2024-10-19,M'gladbach,Heidenheim,3,2,3.3,1.98
-2024-10-19,Freiburg,Augsburg,3,1,1.98,0.99
-2024-10-19,Hoffenheim,Bochum,3,1,2.31,1.32
 2024-10-19,Leverkusen,Ein Frankfurt,2,1,2.97,0.66
+2024-10-19,Hoffenheim,Bochum,3,1,2.31,1.32
+2024-10-19,Freiburg,Augsburg,3,1,1.98,0.99
+2024-10-19,M'gladbach,Heidenheim,3,2,3.3,1.98
+2024-10-19,Mainz,RB Leipzig,0,2,0.66,1.65
 2024-10-19,Bayern Munich,Stuttgart,4,0,3.3,0.33
 2024-10-20,Holstein Kiel,Union Berlin,0,2,1.65,1.32
 2024-10-20,Wolfsburg,Werder Bremen,2,4,1.98,2.31
 2024-10-25,Mainz,M'gladbach,1,1,1.98,1.65
 2024-10-26,Augsburg,Dortmund,2,1,1.32,1.32
-2024-10-26,Werder Bremen,Leverkusen,2,2,2.64,1.98
 2024-10-26,RB Leipzig,Freiburg,3,1,2.97,1.65
-2024-10-26,Stuttgart,Holstein Kiel,2,1,1.98,0.99
 2024-10-26,St Pauli,Wolfsburg,0,0,1.65,1.32
+2024-10-26,Stuttgart,Holstein Kiel,2,1,1.98,0.99
+2024-10-26,Werder Bremen,Leverkusen,2,2,2.64,1.98
 2024-10-27,Heidenheim,Hoffenheim,0,0,0.99,1.32
 2024-10-27,Bochum,Bayern Munich,0,5,0.66,2.97
 2024-10-27,Union Berlin,Ein Frankfurt,1,1,1.32,1.65
 2024-11-01,Leverkusen,Stuttgart,0,0,1.65,0.33
 2024-11-02,Bayern Munich,Union Berlin,3,0,2.31,0.33
-2024-11-02,Dortmund,RB Leipzig,2,1,2.31,0.99
-2024-11-02,Wolfsburg,Augsburg,1,1,1.98,0.33
-2024-11-02,Holstein Kiel,Heidenheim,1,0,1.98,1.32
-2024-11-02,Hoffenheim,St Pauli,0,2,1.98,0.99
 2024-11-02,Ein Frankfurt,Bochum,7,2,2.97,2.64
+2024-11-02,Hoffenheim,St Pauli,0,2,1.98,0.99
+2024-11-02,Holstein Kiel,Heidenheim,1,0,1.98,1.32
+2024-11-02,Wolfsburg,Augsburg,1,1,1.98,0.33
+2024-11-02,Dortmund,RB Leipzig,2,1,2.31,0.99
 2024-11-03,Freiburg,Mainz,0,0,0.66,0.66
 2024-11-03,M'gladbach,Werder Bremen,4,1,2.64,1.65
 2024-11-08,Union Berlin,Freiburg,0,0,1.98,1.32
-2024-11-09,Bochum,Leverkusen,1,1,0.99,0.99
-2024-11-09,Mainz,Dortmund,3,1,2.97,0.33
 2024-11-09,St Pauli,Bayern Munich,0,1,0.0,1.98
-2024-11-09,Werder Bremen,Holstein Kiel,2,1,1.65,1.65
+2024-11-09,Mainz,Dortmund,3,1,2.97,0.33
 2024-11-09,RB Leipzig,M'gladbach,0,0,1.32,1.32
+2024-11-09,Werder Bremen,Holstein Kiel,2,1,1.65,1.65
+2024-11-09,Bochum,Leverkusen,1,1,0.99,0.99
 2024-11-10,Augsburg,Hoffenheim,0,0,1.32,0.66
 2024-11-10,Stuttgart,Ein Frankfurt,2,3,3.63,1.65
 2024-11-10,Heidenheim,Wolfsburg,1,3,1.32,1.98
@@ -99,20 +99,20 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2024-11-24,Holstein Kiel,Mainz,0,3,0.66,2.31
 2024-11-24,M'gladbach,St Pauli,2,0,1.32,0.99
 2024-11-29,St Pauli,Holstein Kiel,3,1,1.32,0.99
-2024-11-30,RB Leipzig,Wolfsburg,1,5,1.32,2.64
 2024-11-30,Augsburg,Bochum,1,0,1.32,0.33
 2024-11-30,Freiburg,M'gladbach,3,1,2.31,1.32
+2024-11-30,RB Leipzig,Wolfsburg,1,5,1.32,2.64
+2024-11-30,Union Berlin,Leverkusen,1,2,0.66,0.99
 2024-11-30,Werder Bremen,Stuttgart,2,2,1.98,1.32
 2024-11-30,Dortmund,Bayern Munich,1,1,0.66,1.65
-2024-11-30,Union Berlin,Leverkusen,1,2,0.66,0.99
 2024-12-01,Mainz,Hoffenheim,2,0,2.64,0.66
 2024-12-01,Heidenheim,Ein Frankfurt,0,4,0.33,2.64
 2024-12-06,Stuttgart,Union Berlin,3,2,1.65,0.99
-2024-12-07,Leverkusen,St Pauli,2,1,0.66,1.32
-2024-12-07,M'gladbach,Dortmund,1,1,0.99,0.99
+2024-12-07,Ein Frankfurt,Augsburg,2,2,1.32,0.99
 2024-12-07,Bayern Munich,Heidenheim,4,2,3.3,0.66
 2024-12-07,Bochum,Werder Bremen,0,1,0.66,0.33
-2024-12-07,Ein Frankfurt,Augsburg,2,2,1.32,0.99
+2024-12-07,Leverkusen,St Pauli,2,1,0.66,1.32
+2024-12-07,M'gladbach,Dortmund,1,1,0.99,0.99
 2024-12-07,Holstein Kiel,RB Leipzig,0,2,1.65,1.65
 2024-12-08,Wolfsburg,Mainz,4,3,1.65,1.65
 2024-12-08,Hoffenheim,Freiburg,1,1,1.65,1.32
@@ -122,9 +122,9 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2024-12-14,M'gladbach,Holstein Kiel,4,1,1.98,0.99
 2024-12-14,Union Berlin,Bochum,0,2,,
 2024-12-14,St Pauli,Werder Bremen,0,2,1.32,1.32
+2024-12-15,RB Leipzig,Ein Frankfurt,2,1,2.97,0.99
 2024-12-15,Heidenheim,Stuttgart,1,3,0.66,2.31
 2024-12-15,Dortmund,Hoffenheim,1,1,0.66,0.33
-2024-12-15,RB Leipzig,Ein Frankfurt,2,1,2.97,0.99
 2024-12-20,Bayern Munich,RB Leipzig,5,1,2.97,0.33
 2024-12-21,Ein Frankfurt,Mainz,1,3,2.97,0.99
 2024-12-21,Hoffenheim,M'gladbach,1,2,2.64,0.99
@@ -148,26 +148,26 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-01-14,Leverkusen,Mainz,1,0,2.97,1.32
 2025-01-14,Wolfsburg,M'gladbach,5,1,1.65,1.65
 2025-01-15,Bochum,St Pauli,1,0,1.65,0.33
-2025-01-15,Bayern Munich,Hoffenheim,5,0,3.3,0.66
-2025-01-15,Stuttgart,RB Leipzig,2,1,1.98,0.99
-2025-01-15,Union Berlin,Augsburg,0,2,0.66,1.65
 2025-01-15,Werder Bremen,Heidenheim,3,3,1.65,1.65
+2025-01-15,Bayern Munich,Hoffenheim,5,0,3.3,0.66
+2025-01-15,Union Berlin,Augsburg,0,2,0.66,1.65
+2025-01-15,Stuttgart,RB Leipzig,2,1,1.98,0.99
 2025-01-17,Ein Frankfurt,Dortmund,2,0,1.65,0.99
 2025-01-18,Bayern Munich,Wolfsburg,3,2,3.3,0.99
-2025-01-18,Holstein Kiel,Hoffenheim,1,3,0.99,1.98
-2025-01-18,Heidenheim,St Pauli,0,2,0.33,1.32
-2025-01-18,Leverkusen,M'gladbach,3,1,1.65,1.32
-2025-01-18,Stuttgart,Freiburg,4,0,2.31,0.0
 2025-01-18,Bochum,RB Leipzig,3,3,0.99,0.99
+2025-01-18,Heidenheim,St Pauli,0,2,0.33,1.32
+2025-01-18,Holstein Kiel,Hoffenheim,1,3,0.99,1.98
+2025-01-18,Stuttgart,Freiburg,4,0,2.31,0.0
+2025-01-18,Leverkusen,M'gladbach,3,1,1.65,1.32
 2025-01-19,Union Berlin,Mainz,2,1,1.32,0.33
 2025-01-19,Werder Bremen,Augsburg,0,2,0.66,1.32
 2025-01-24,Wolfsburg,Holstein Kiel,2,2,1.65,0.66
-2025-01-25,Mainz,Stuttgart,2,0,1.32,1.65
-2025-01-25,RB Leipzig,Leverkusen,2,2,1.32,2.31
-2025-01-25,Augsburg,Heidenheim,2,1,2.31,1.98
 2025-01-25,Dortmund,Werder Bremen,2,2,1.32,1.32
+2025-01-25,Augsburg,Heidenheim,2,1,2.31,1.98
 2025-01-25,Freiburg,Bayern Munich,1,2,0.66,0.99
+2025-01-25,Mainz,Stuttgart,2,0,1.32,1.65
 2025-01-25,M'gladbach,Bochum,3,0,1.98,1.32
+2025-01-25,RB Leipzig,Leverkusen,2,2,1.32,2.31
 2025-01-26,Hoffenheim,Ein Frankfurt,2,2,2.64,2.31
 2025-01-26,St Pauli,Union Berlin,3,0,1.65,0.66
 2025-01-31,Werder Bremen,Mainz,1,0,1.65,0.66
@@ -181,11 +181,11 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-02-02,Leverkusen,Hoffenheim,3,1,1.65,2.31
 2025-02-07,Bayern Munich,Werder Bremen,3,0,3.96,0.0
 2025-02-08,Dortmund,Stuttgart,1,2,1.65,0.66
-2025-02-08,M'gladbach,Ein Frankfurt,1,1,0.99,2.31
-2025-02-08,Wolfsburg,Leverkusen,0,0,2.64,0.33
-2025-02-08,Mainz,Augsburg,0,0,1.65,0.66
-2025-02-08,Hoffenheim,Union Berlin,0,4,1.32,2.31
 2025-02-08,Freiburg,Heidenheim,1,0,0.99,1.65
+2025-02-08,Hoffenheim,Union Berlin,0,4,1.32,2.31
+2025-02-08,Mainz,Augsburg,0,0,1.65,0.66
+2025-02-08,Wolfsburg,Leverkusen,0,0,2.64,0.33
+2025-02-08,M'gladbach,Ein Frankfurt,1,1,0.99,2.31
 2025-02-09,Holstein Kiel,Bochum,2,2,0.99,1.98
 2025-02-09,RB Leipzig,St Pauli,2,0,1.98,1.32
 2025-02-14,Augsburg,RB Leipzig,0,0,0.66,1.32
@@ -203,25 +203,25 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-02-22,M'gladbach,Augsburg,0,3,1.65,1.32
 2025-02-22,Wolfsburg,Bochum,1,1,1.98,1.65
 2025-02-22,Dortmund,Union Berlin,6,0,2.64,0.33
+2025-02-23,Hoffenheim,Stuttgart,1,1,0.66,2.31
 2025-02-23,RB Leipzig,Heidenheim,2,2,1.98,0.66
 2025-02-23,Bayern Munich,Ein Frankfurt,4,0,3.96,0.66
-2025-02-23,Hoffenheim,Stuttgart,1,1,0.66,2.31
 2025-02-28,Stuttgart,Bayern Munich,1,3,0.99,2.64
-2025-03-01,RB Leipzig,Mainz,1,2,1.32,0.99
 2025-03-01,Bochum,Hoffenheim,0,1,0.99,0.66
 2025-03-01,Heidenheim,M'gladbach,0,3,1.65,1.65
+2025-03-01,RB Leipzig,Mainz,1,2,1.32,0.99
+2025-03-01,St Pauli,Dortmund,0,2,0.33,0.99
 2025-03-01,Werder Bremen,Wolfsburg,1,2,2.31,0.99
 2025-03-01,Ein Frankfurt,Leverkusen,1,4,0.99,2.97
-2025-03-01,St Pauli,Dortmund,0,2,0.33,0.99
 2025-03-02,Union Berlin,Holstein Kiel,0,1,0.99,0.99
 2025-03-02,Augsburg,Freiburg,0,0,1.65,0.99
 2025-03-07,M'gladbach,Mainz,1,3,1.32,2.64
-2025-03-08,Wolfsburg,St Pauli,1,1,1.32,1.32
-2025-03-08,Freiburg,RB Leipzig,0,0,0.66,0.99
 2025-03-08,Bayern Munich,Bochum,2,3,1.65,1.65
 2025-03-08,Dortmund,Augsburg,0,1,0.33,0.33
 2025-03-08,Holstein Kiel,Stuttgart,2,2,1.65,0.66
 2025-03-08,Leverkusen,Werder Bremen,0,2,1.32,2.31
+2025-03-08,Wolfsburg,St Pauli,1,1,1.32,1.32
+2025-03-08,Freiburg,RB Leipzig,0,0,0.66,0.99
 2025-03-09,Ein Frankfurt,Union Berlin,1,2,0.99,0.99
 2025-03-09,Hoffenheim,Heidenheim,1,1,0.99,1.65
 2025-03-14,St Pauli,Hoffenheim,1,0,1.65,0.0
@@ -230,25 +230,25 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-03-15,Union Berlin,Bayern Munich,1,1,0.99,1.32
 2025-03-15,Werder Bremen,M'gladbach,2,4,0.66,2.31
 2025-03-15,RB Leipzig,Dortmund,2,0,1.65,2.97
+2025-03-16,Stuttgart,Leverkusen,3,4,1.98,1.32
 2025-03-16,Bochum,Ein Frankfurt,1,3,2.31,2.31
 2025-03-16,Heidenheim,Holstein Kiel,3,1,1.65,1.32
-2025-03-16,Stuttgart,Leverkusen,3,4,1.98,1.32
 2025-03-28,Leverkusen,Bochum,3,1,1.65,0.99
 2025-03-29,Bayern Munich,St Pauli,3,2,2.97,1.32
-2025-03-29,Ein Frankfurt,Stuttgart,1,0,1.98,0.66
-2025-03-29,Wolfsburg,Heidenheim,0,1,0.66,1.32
-2025-03-29,M'gladbach,RB Leipzig,1,0,0.99,0.99
-2025-03-29,Holstein Kiel,Werder Bremen,0,3,0.0,2.31
 2025-03-29,Hoffenheim,Augsburg,1,1,1.32,1.32
+2025-03-29,Holstein Kiel,Werder Bremen,0,3,0.0,2.31
+2025-03-29,M'gladbach,RB Leipzig,1,0,0.99,0.99
+2025-03-29,Wolfsburg,Heidenheim,0,1,0.66,1.32
+2025-03-29,Ein Frankfurt,Stuttgart,1,0,1.98,0.66
 2025-03-30,Freiburg,Union Berlin,1,2,0.99,1.98
 2025-03-30,Dortmund,Mainz,3,1,2.31,0.99
 2025-04-04,Augsburg,Bayern Munich,1,3,0.99,2.31
+2025-04-05,Heidenheim,Leverkusen,0,1,0.66,0.66
 2025-04-05,Bochum,Stuttgart,0,4,0.66,1.98
 2025-04-05,Freiburg,Dortmund,1,4,0.99,2.31
-2025-04-05,Heidenheim,Leverkusen,0,1,0.66,0.66
+2025-04-05,Werder Bremen,Ein Frankfurt,2,0,1.32,0.0
 2025-04-05,Mainz,Holstein Kiel,1,1,0.99,1.65
 2025-04-05,RB Leipzig,Hoffenheim,3,1,1.65,1.65
-2025-04-05,Werder Bremen,Ein Frankfurt,2,0,1.32,0.0
 2025-04-06,St Pauli,M'gladbach,1,1,2.97,0.99
 2025-04-06,Union Berlin,Wolfsburg,1,0,0.99,0.99
 2025-04-11,Wolfsburg,RB Leipzig,2,3,1.98,1.65
@@ -260,93 +260,93 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-04-12,Bayern Munich,Dortmund,2,2,3.63,0.99
 2025-04-13,Stuttgart,Werder Bremen,1,2,1.32,1.65
 2025-04-13,Ein Frankfurt,Heidenheim,3,0,2.64,0.99
-2025-04-19,Freiburg,Hoffenheim,3,2,1.98,1.98
-2025-04-19,Heidenheim,Bayern Munich,0,4,0.33,3.63
 2025-04-19,Mainz,Wolfsburg,2,2,2.31,1.32
 2025-04-19,RB Leipzig,Holstein Kiel,1,1,1.32,0.99
 2025-04-19,Werder Bremen,Bochum,1,0,1.32,0.33
 2025-04-19,Union Berlin,Stuttgart,4,4,1.65,1.98
+2025-04-19,Freiburg,Hoffenheim,3,2,1.98,1.98
+2025-04-19,Heidenheim,Bayern Munich,0,4,0.33,3.63
+2025-04-20,Augsburg,Ein Frankfurt,0,0,0.66,1.65
 2025-04-20,Dortmund,M'gladbach,3,2,1.98,0.99
 2025-04-20,St Pauli,Leverkusen,1,1,1.65,1.32
-2025-04-20,Augsburg,Ein Frankfurt,0,0,0.66,1.65
 2025-04-25,Stuttgart,Heidenheim,0,1,0.99,0.66
 2025-04-26,Bayern Munich,Mainz,3,0,1.98,0.99
-2025-04-26,Hoffenheim,Dortmund,2,3,0.99,2.64
 2025-04-26,Holstein Kiel,M'gladbach,4,3,3.63,2.31
-2025-04-26,Leverkusen,Augsburg,2,0,1.65,0.66
-2025-04-26,Wolfsburg,Freiburg,0,1,0.33,0.66
+2025-04-26,Hoffenheim,Dortmund,2,3,0.99,2.64
 2025-04-26,Ein Frankfurt,RB Leipzig,4,0,1.98,0.99
+2025-04-26,Wolfsburg,Freiburg,0,1,0.33,0.66
+2025-04-26,Leverkusen,Augsburg,2,0,1.65,0.66
 2025-04-27,Bochum,Union Berlin,1,1,1.32,0.33
 2025-04-27,Werder Bremen,St Pauli,0,0,0.66,1.32
 2025-05-02,Heidenheim,Bochum,0,0,0.99,0.99
-2025-05-03,St Pauli,Stuttgart,0,1,0.33,2.64
 2025-05-03,M'gladbach,Hoffenheim,4,4,2.31,2.64
+2025-05-03,RB Leipzig,Bayern Munich,3,3,1.98,1.98
+2025-05-03,St Pauli,Stuttgart,0,1,0.33,2.64
 2025-05-03,Union Berlin,Werder Bremen,2,2,2.31,1.98
 2025-05-03,Dortmund,Wolfsburg,4,0,1.65,0.66
-2025-05-03,RB Leipzig,Bayern Munich,3,3,1.98,1.98
+2025-05-04,Mainz,Ein Frankfurt,1,1,0.99,0.66
 2025-05-04,Augsburg,Holstein Kiel,1,3,3.3,1.65
 2025-05-04,Freiburg,Leverkusen,2,2,1.32,0.66
-2025-05-04,Mainz,Ein Frankfurt,1,1,0.99,0.66
 2025-05-09,Wolfsburg,Hoffenheim,2,2,1.65,2.31
-2025-05-10,Werder Bremen,RB Leipzig,0,0,1.98,1.32
-2025-05-10,Bayern Munich,M'gladbach,2,0,2.97,1.98
 2025-05-10,Bochum,Mainz,1,4,1.98,2.64
 2025-05-10,Holstein Kiel,Freiburg,1,2,0.99,1.32
 2025-05-10,Union Berlin,Heidenheim,0,3,0.33,1.32
+2025-05-10,Werder Bremen,RB Leipzig,0,0,1.98,1.32
+2025-05-10,Bayern Munich,M'gladbach,2,0,2.97,1.98
+2025-05-11,Leverkusen,Dortmund,2,4,3.3,1.65
 2025-05-11,Ein Frankfurt,St Pauli,2,2,1.65,0.66
 2025-05-11,Stuttgart,Augsburg,4,0,3.63,0.0
-2025-05-11,Leverkusen,Dortmund,2,4,3.3,1.65
+2025-05-17,Freiburg,Ein Frankfurt,1,3,0.33,1.98
 2025-05-17,Augsburg,Union Berlin,1,2,1.32,1.32
 2025-05-17,Dortmund,Holstein Kiel,3,0,1.98,0.66
-2025-05-17,Freiburg,Ein Frankfurt,1,3,0.33,1.98
 2025-05-17,Heidenheim,Werder Bremen,1,4,2.64,2.31
 2025-05-17,Hoffenheim,Bayern Munich,0,4,0.66,1.65
 2025-05-17,Mainz,Leverkusen,2,2,1.98,1.32
-2025-05-17,M'gladbach,Wolfsburg,0,1,0.99,1.98
 2025-05-17,RB Leipzig,Stuttgart,2,3,1.65,2.31
 2025-05-17,St Pauli,Bochum,0,2,0.66,1.98
+2025-05-17,M'gladbach,Wolfsburg,0,1,0.99,1.98
 2025-08-22,Bayern Munich,RB Leipzig,6,0,3.3,0.33
-2025-08-23,Heidenheim,Wolfsburg,1,3,0.66,1.65
 2025-08-23,Ein Frankfurt,Werder Bremen,4,1,1.65,1.65
 2025-08-23,Freiburg,Augsburg,1,3,1.32,1.65
+2025-08-23,Heidenheim,Wolfsburg,1,3,0.66,1.65
+2025-08-23,Leverkusen,Hoffenheim,1,2,0.66,1.65
 2025-08-23,Union Berlin,Stuttgart,2,1,0.66,1.98
 2025-08-23,St Pauli,Dortmund,3,3,2.31,2.31
-2025-08-23,Leverkusen,Hoffenheim,1,2,0.66,1.65
 2025-08-24,Mainz,FC Koln,0,1,0.66,0.66
 2025-08-24,M'gladbach,Hamburg,0,0,1.32,0.66
 2025-08-29,Hamburg,St Pauli,0,2,0.66,1.98
-2025-08-30,Werder Bremen,Leverkusen,3,3,1.65,1.32
-2025-08-30,Augsburg,Bayern Munich,2,3,0.99,3.3
 2025-08-30,Hoffenheim,Ein Frankfurt,1,3,1.65,1.98
 2025-08-30,RB Leipzig,Heidenheim,2,0,1.65,0.99
 2025-08-30,Stuttgart,M'gladbach,1,0,1.65,1.98
+2025-08-30,Werder Bremen,Leverkusen,3,3,1.65,1.32
+2025-08-30,Augsburg,Bayern Munich,2,3,0.99,3.3
 2025-08-31,Wolfsburg,Mainz,1,1,0.99,0.99
 2025-08-31,Dortmund,Union Berlin,3,0,1.98,0.99
 2025-08-31,FC Koln,Freiburg,4,1,1.98,0.66
 2025-09-12,Leverkusen,Ein Frankfurt,3,1,2.64,0.66
-2025-09-13,Freiburg,Stuttgart,3,1,1.98,0.66
 2025-09-13,Heidenheim,Dortmund,0,2,0.33,2.64
+2025-09-13,Freiburg,Stuttgart,3,1,1.98,0.66
 2025-09-13,Mainz,RB Leipzig,0,1,0.66,0.99
 2025-09-13,Union Berlin,Hoffenheim,2,4,2.31,2.64
-2025-09-13,Wolfsburg,FC Koln,3,3,1.98,2.64
 2025-09-13,Bayern Munich,Hamburg,5,0,3.96,0.66
+2025-09-13,Wolfsburg,FC Koln,3,3,1.98,2.64
 2025-09-14,St Pauli,Augsburg,2,1,2.31,1.65
 2025-09-14,M'gladbach,Werder Bremen,0,4,0.99,2.31
 2025-09-19,Stuttgart,St Pauli,2,0,2.64,0.66
-2025-09-20,Hoffenheim,Bayern Munich,1,4,1.32,3.3
 2025-09-20,Augsburg,Mainz,1,4,1.65,1.32
+2025-09-20,Hamburg,Heidenheim,2,1,2.97,2.64
+2025-09-20,Hoffenheim,Bayern Munich,1,4,1.32,3.3
 2025-09-20,Werder Bremen,Freiburg,0,3,1.65,1.65
 2025-09-20,RB Leipzig,FC Koln,3,1,2.64,0.66
-2025-09-20,Hamburg,Heidenheim,2,1,2.97,2.64
+2025-09-21,Dortmund,Wolfsburg,1,0,1.32,0.33
 2025-09-21,Ein Frankfurt,Union Berlin,3,4,3.3,1.65
 2025-09-21,Leverkusen,M'gladbach,1,1,2.97,2.31
-2025-09-21,Dortmund,Wolfsburg,1,0,1.32,0.33
 2025-09-26,Bayern Munich,Werder Bremen,4,0,4.29,0.99
-2025-09-27,Wolfsburg,RB Leipzig,0,1,1.32,1.98
-2025-09-27,M'gladbach,Ein Frankfurt,4,6,2.64,2.31
 2025-09-27,Heidenheim,Augsburg,2,1,1.65,0.66
 2025-09-27,Mainz,Dortmund,0,2,0.66,1.32
 2025-09-27,St Pauli,Leverkusen,1,2,1.98,1.32
+2025-09-27,Wolfsburg,RB Leipzig,0,1,1.32,1.98
+2025-09-27,M'gladbach,Ein Frankfurt,4,6,2.64,2.31
 2025-09-28,Freiburg,Hoffenheim,1,1,0.33,1.32
 2025-09-28,FC Koln,Stuttgart,1,2,1.98,1.65
 2025-09-28,Union Berlin,Hamburg,0,0,0.66,1.98
@@ -378,12 +378,12 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-10-26,Leverkusen,Freiburg,2,0,1.32,0.99
 2025-10-26,Stuttgart,Mainz,2,1,2.64,0.66
 2025-10-31,Augsburg,Dortmund,0,1,0.33,0.33
-2025-11-01,Heidenheim,Ein Frankfurt,1,1,1.32,0.99
 2025-11-01,Mainz,Werder Bremen,1,1,1.65,0.99
+2025-11-01,Heidenheim,Ein Frankfurt,1,1,1.32,0.99
 2025-11-01,RB Leipzig,Stuttgart,3,1,2.97,1.32
 2025-11-01,St Pauli,M'gladbach,0,4,1.32,3.63
-2025-11-01,Union Berlin,Freiburg,0,0,0.66,1.32
 2025-11-01,Bayern Munich,Leverkusen,3,0,1.32,0.33
+2025-11-01,Union Berlin,Freiburg,0,0,0.66,1.32
 2025-11-02,FC Koln,Hamburg,4,1,3.3,1.65
 2025-11-02,Wolfsburg,Hoffenheim,2,3,1.98,1.32
 2025-11-07,Werder Bremen,Wolfsburg,2,1,2.31,1.32
@@ -392,9 +392,9 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-11-08,Leverkusen,Heidenheim,6,0,3.3,0.0
 2025-11-08,Union Berlin,Bayern Munich,2,2,1.32,1.32
 2025-11-08,M'gladbach,FC Koln,3,1,1.32,1.65
+2025-11-09,Ein Frankfurt,Mainz,1,0,1.32,0.0
 2025-11-09,Freiburg,St Pauli,2,1,1.32,0.66
 2025-11-09,Stuttgart,Augsburg,3,2,1.98,1.98
-2025-11-09,Ein Frankfurt,Mainz,1,0,1.32,0.0
 2025-11-21,Mainz,Hoffenheim,1,1,0.99,1.65
 2025-11-22,Augsburg,Hamburg,1,0,1.98,1.98
 2025-11-22,Bayern Munich,Freiburg,6,2,2.64,0.66
@@ -406,10 +406,10 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-11-23,St Pauli,Union Berlin,0,1,0.99,0.99
 2025-11-28,M'gladbach,RB Leipzig,0,0,0.33,1.32
 2025-11-29,Bayern Munich,St Pauli,3,1,1.32,0.33
-2025-11-29,Hoffenheim,Augsburg,3,0,0.99,1.32
-2025-11-29,Union Berlin,Heidenheim,1,2,0.66,0.66
-2025-11-29,Werder Bremen,FC Koln,1,1,1.32,0.66
 2025-11-29,Leverkusen,Dortmund,1,2,1.32,1.32
+2025-11-29,Hoffenheim,Augsburg,3,0,0.99,1.32
+2025-11-29,Werder Bremen,FC Koln,1,1,1.32,0.66
+2025-11-29,Union Berlin,Heidenheim,1,2,0.66,0.66
 2025-11-30,Hamburg,Stuttgart,2,1,0.66,0.99
 2025-11-30,Ein Frankfurt,Wolfsburg,1,1,0.99,0.99
 2025-11-30,Freiburg,Mainz,4,0,3.3,0.33
@@ -432,12 +432,12 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2025-12-14,Bayern Munich,Mainz,2,2,3.63,0.66
 2025-12-14,Werder Bremen,Stuttgart,0,4,0.99,3.96
 2025-12-19,Dortmund,M'gladbach,2,0,1.32,0.33
-2025-12-20,Augsburg,Werder Bremen,0,0,1.98,0.0
 2025-12-20,FC Koln,Union Berlin,0,1,0.66,0.99
-2025-12-20,Hamburg,Ein Frankfurt,1,1,0.99,0.99
-2025-12-20,Stuttgart,Hoffenheim,0,0,0.99,0.33
 2025-12-20,Wolfsburg,Freiburg,3,4,1.98,2.64
+2025-12-20,Augsburg,Werder Bremen,0,0,1.98,0.0
+2025-12-20,Stuttgart,Hoffenheim,0,0,0.99,0.33
 2025-12-20,RB Leipzig,Leverkusen,1,3,2.31,2.64
+2025-12-20,Hamburg,Ein Frankfurt,1,1,0.99,0.99
 2025-12-21,Mainz,St Pauli,0,0,0.33,0.33
 2025-12-21,Heidenheim,Bayern Munich,0,4,0.33,3.63
 2026-01-09,Ein Frankfurt,Dortmund,3,3,1.98,1.98
@@ -465,12 +465,12 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2026-01-18,Stuttgart,Union Berlin,1,1,1.32,0.99
 2026-01-18,Augsburg,Freiburg,2,2,1.65,1.65
 2026-01-23,St Pauli,Hamburg,0,0,0.99,0.66
-2026-01-24,Heidenheim,RB Leipzig,0,3,0.66,2.64
 2026-01-24,Bayern Munich,Augsburg,1,2,1.98,1.98
 2026-01-24,Ein Frankfurt,Hoffenheim,1,3,0.99,1.65
+2026-01-24,Heidenheim,RB Leipzig,0,3,0.66,2.64
+2026-01-24,Leverkusen,Werder Bremen,1,0,1.32,0.99
 2026-01-24,Mainz,Wolfsburg,3,1,2.97,0.66
 2026-01-24,Union Berlin,Dortmund,0,3,0.99,1.65
-2026-01-24,Leverkusen,Werder Bremen,1,0,1.32,0.99
 2026-01-25,M'gladbach,Stuttgart,0,3,0.99,2.64
 2026-01-25,Freiburg,FC Koln,2,1,1.65,1.32
 2026-01-27,St Pauli,RB Leipzig,1,1,0.66,1.65
@@ -531,57 +531,57 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2026-03-08,St Pauli,Ein Frankfurt,0,0,0.66,0.66
 2026-03-08,Union Berlin,Werder Bremen,1,4,0.66,1.65
 2026-03-13,M'gladbach,St Pauli,2,0,1.32,0.33
-2026-03-14,Dortmund,Augsburg,2,0,1.65,0.99
-2026-03-14,Ein Frankfurt,Heidenheim,1,0,1.32,0.33
 2026-03-14,Hoffenheim,Wolfsburg,1,1,1.98,0.66
+2026-03-14,Dortmund,Augsburg,2,0,1.65,0.99
 2026-03-14,Leverkusen,Bayern Munich,1,1,2.31,1.65
 2026-03-14,Hamburg,FC Koln,1,1,0.33,0.66
+2026-03-14,Ein Frankfurt,Heidenheim,1,0,1.32,0.33
 2026-03-15,Werder Bremen,Mainz,0,2,0.99,0.66
 2026-03-15,Freiburg,Union Berlin,0,1,1.98,1.32
 2026-03-15,Stuttgart,RB Leipzig,1,0,1.32,1.32
 2026-03-20,RB Leipzig,Hoffenheim,5,0,2.97,0.66
+2026-03-21,Wolfsburg,Werder Bremen,0,1,1.32,0.99
+2026-03-21,Dortmund,Hamburg,3,2,2.64,1.32
 2026-03-21,Bayern Munich,Union Berlin,4,0,2.97,0.33
 2026-03-21,FC Koln,M'gladbach,3,3,1.65,0.99
 2026-03-21,Heidenheim,Leverkusen,3,3,1.65,1.65
-2026-03-21,Wolfsburg,Werder Bremen,0,1,1.32,0.99
-2026-03-21,Dortmund,Hamburg,3,2,2.64,1.32
-2026-03-22,Mainz,Ein Frankfurt,2,1,1.65,1.32
 2026-03-22,St Pauli,Freiburg,1,2,1.65,1.98
 2026-03-22,Augsburg,Stuttgart,2,5,2.31,2.64
-2026-04-04,Leverkusen,Wolfsburg,6,3,3.63,1.65
+2026-03-22,Mainz,Ein Frankfurt,2,1,1.65,1.32
 2026-04-04,Freiburg,Bayern Munich,2,3,1.32,2.97
 2026-04-04,Hamburg,Augsburg,1,1,1.32,0.99
+2026-04-04,Hoffenheim,Mainz,1,2,1.65,1.65
+2026-04-04,Leverkusen,Wolfsburg,6,3,3.63,1.65
 2026-04-04,M'gladbach,Heidenheim,2,2,2.31,2.31
 2026-04-04,Werder Bremen,RB Leipzig,1,2,1.65,0.66
 2026-04-04,Stuttgart,Dortmund,0,2,0.99,0.99
-2026-04-04,Hoffenheim,Mainz,1,2,1.65,1.65
 2026-04-05,Union Berlin,St Pauli,1,1,2.64,0.66
 2026-04-05,Ein Frankfurt,FC Koln,2,2,2.31,2.97
 2026-04-10,Augsburg,Hoffenheim,2,2,2.64,1.32
+2026-04-11,RB Leipzig,M'gladbach,1,0,3.63,0.99
+2026-04-11,Dortmund,Leverkusen,0,1,0.33,1.32
 2026-04-11,Wolfsburg,Ein Frankfurt,1,2,2.31,1.32
 2026-04-11,St Pauli,Bayern Munich,0,5,0.99,2.64
-2026-04-11,Dortmund,Leverkusen,0,1,0.33,1.32
 2026-04-11,Heidenheim,Union Berlin,3,1,0.99,0.99
-2026-04-11,RB Leipzig,M'gladbach,1,0,3.63,0.99
-2026-04-12,Mainz,Freiburg,0,1,0.99,0.99
 2026-04-12,FC Koln,Werder Bremen,3,1,2.64,0.66
 2026-04-12,Stuttgart,Hamburg,4,0,3.63,1.65
+2026-04-12,Mainz,Freiburg,0,1,0.99,0.99
 2026-04-17,St Pauli,FC Koln,1,1,1.98,0.33
 2026-04-18,Hoffenheim,Dortmund,2,1,1.32,0.99
-2026-04-18,Leverkusen,Augsburg,1,2,3.3,1.65
-2026-04-18,Union Berlin,Wolfsburg,1,2,2.31,1.32
-2026-04-18,Werder Bremen,Hamburg,3,1,3.3,0.99
 2026-04-18,Ein Frankfurt,RB Leipzig,1,3,1.65,2.64
+2026-04-18,Leverkusen,Augsburg,1,2,3.3,1.65
+2026-04-18,Werder Bremen,Hamburg,3,1,3.3,0.99
+2026-04-18,Union Berlin,Wolfsburg,1,2,2.31,1.32
 2026-04-19,Freiburg,Heidenheim,2,1,1.32,0.66
 2026-04-19,Bayern Munich,Stuttgart,4,2,2.97,2.31
 2026-04-19,M'gladbach,Mainz,1,1,1.32,2.31
 2026-04-24,RB Leipzig,Union Berlin,3,1,3.3,0.33
-2026-04-25,Heidenheim,St Pauli,2,0,1.65,0.66
 2026-04-25,Augsburg,Ein Frankfurt,1,1,0.99,2.31
 2026-04-25,FC Koln,Leverkusen,1,2,3.3,0.99
+2026-04-25,Heidenheim,St Pauli,2,0,1.65,0.66
+2026-04-25,Mainz,Bayern Munich,3,4,2.64,1.98
 2026-04-25,Wolfsburg,M'gladbach,0,0,1.32,0.66
 2026-04-25,Hamburg,Hoffenheim,1,2,1.32,1.98
-2026-04-25,Mainz,Bayern Munich,3,4,2.64,1.98
 2026-04-26,Stuttgart,Werder Bremen,1,1,1.32,0.99
 2026-04-26,Dortmund,Freiburg,4,0,1.65,1.32
 2026-05-02,Bayern Munich,Heidenheim,3,3,2.31,1.65
@@ -599,18 +599,18 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2026-05-09,RB Leipzig,St Pauli,2,1,1.65,0.99
 2026-05-09,Stuttgart,Leverkusen,3,1,2.97,1.65
 2026-05-09,Wolfsburg,Bayern Munich,0,1,1.65,2.97
+2026-05-10,Hamburg,Freiburg,3,2,1.65,0.99
 2026-05-10,FC Koln,Heidenheim,1,3,2.31,1.65
 2026-05-10,Mainz,Union Berlin,1,3,0.99,2.97
-2026-05-10,Hamburg,Freiburg,3,2,1.65,0.99
-2026-05-16,Werder Bremen,Dortmund,0,2,0.99,2.97
+2026-05-16,Bayern Munich,FC Koln,5,1,2.31,0.66
 2026-05-16,Ein Frankfurt,Stuttgart,2,2,2.31,2.31
 2026-05-16,Freiburg,RB Leipzig,4,1,1.65,1.98
-2026-05-16,Bayern Munich,FC Koln,5,1,2.31,0.66
-2026-05-16,Union Berlin,Augsburg,4,0,2.97,0.33
-2026-05-16,M'gladbach,Hoffenheim,4,0,1.98,0.99
-2026-05-16,St Pauli,Wolfsburg,1,3,0.66,3.3
 2026-05-16,Heidenheim,Mainz,0,2,1.65,2.97
 2026-05-16,Leverkusen,Hamburg,1,1,2.97,1.98
+2026-05-16,M'gladbach,Hoffenheim,4,0,1.98,0.99
+2026-05-16,St Pauli,Wolfsburg,1,3,0.66,3.3
+2026-05-16,Union Berlin,Augsburg,4,0,2.97,0.33
+2026-05-16,Werder Bremen,Dortmund,0,2,0.99,2.97
 2026-08-28,Bayern Munich,Stuttgart,5,1,2.97,1.32
 2026-08-29,Elversberg,Leverkusen,3,2,1.98,1.32
 2026-08-29,FC Koln,Hoffenheim,3,2,1.98,1.32
@@ -644,9 +644,9 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2026-09-19,M'gladbach,Mainz,3,4,2.31,2.64
 2026-09-19,Werder Bremen,Augsburg,3,2,3.63,1.32
 2026-09-19,Stuttgart,Dortmund,0,1,1.65,0.66
-2026-09-20,Paderborn,Hoffenheim,3,1,1.65,0.66
 2026-09-20,Leverkusen,RB Leipzig,2,0,1.98,0.99
 2026-09-20,Schalke 04,Elversberg,0,0,0.33,0.33
+2026-09-20,Paderborn,Hoffenheim,3,1,1.65,0.66
 2026-10-09,Dortmund,Werder Bremen,2,2,2.97,1.32
 2026-10-10,Augsburg,Bayern Munich,2,2,1.65,3.3
 2026-10-10,Hoffenheim,Hamburg,2,3,1.32,1.32
@@ -657,12 +657,12 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2026-10-11,FC Koln,M'gladbach,2,1,2.31,2.31
 2026-10-11,Freiburg,Schalke 04,2,1,1.32,0.33
 2026-10-16,Ein Frankfurt,FC Koln,1,0,2.31,0.99
-2026-10-17,Hamburg,Stuttgart,1,0,0.99,1.65
 2026-10-17,Elversberg,Augsburg,4,3,2.64,2.64
+2026-10-17,Hamburg,Stuttgart,1,0,0.99,1.65
 2026-10-17,Schalke 04,Mainz,0,1,0.99,1.98
 2026-10-17,Union Berlin,Dortmund,0,0,0.0,0.66
-2026-10-17,Bayern Munich,RB Leipzig,6,1,5.61,1.32
 2026-10-17,Werder Bremen,Paderborn,2,2,3.63,1.32
+2026-10-17,Bayern Munich,RB Leipzig,6,1,5.61,1.32
 2026-10-18,Leverkusen,Freiburg,2,1,1.65,0.66
 2026-10-18,M'gladbach,Hoffenheim,1,2,0.99,2.64
 2026-10-23,Stuttgart,M'gladbach,2,3,1.65,1.98
@@ -693,38 +693,47 @@ MatchDate,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Home_xG,Away_xG
 2026-11-08,Freiburg,Union Berlin,2,0,2.97,0.0
 2026-11-08,Hoffenheim,Schalke 04,2,1,2.31,1.98
 2026-11-20,Bayern Munich,FC Koln,1,1,0.33,1.32
+2026-11-21,Leverkusen,Paderborn,4,0,3.3,0.33
 2026-11-21,Ein Frankfurt,Hoffenheim,1,0,1.98,1.32
 2026-11-21,Elversberg,Freiburg,0,1,0.66,0.33
-2026-11-21,Leverkusen,Paderborn,4,0,3.3,0.33
-2026-11-21,M'gladbach,Dortmund,0,1,0.66,1.65
 2026-11-21,Union Berlin,RB Leipzig,1,5,2.64,3.3
 2026-11-21,Schalke 04,Stuttgart,0,0,2.31,1.32
+2026-11-21,M'gladbach,Dortmund,0,1,0.66,1.65
 2026-11-22,Augsburg,Mainz,3,1,2.97,1.32
 2026-11-22,Werder Bremen,Hamburg,4,0,2.31,0.66
 2026-11-27,Werder Bremen,M'gladbach,3,3,2.64,1.98
+2026-11-28,Paderborn,Schalke 04,8,1,3.63,0.99
+2026-11-28,Stuttgart,Ein Frankfurt,2,2,1.65,2.31
 2026-11-28,FC Koln,Elversberg,5,0,1.98,1.98
 2026-11-28,Hamburg,Bayern Munich,0,0,0.99,0.0
 2026-11-28,Mainz,Union Berlin,2,1,1.98,1.32
-2026-11-28,Paderborn,Schalke 04,8,1,3.63,0.99
-2026-11-28,Stuttgart,Ein Frankfurt,2,2,1.65,2.31
-2026-11-29,Freiburg,RB Leipzig,2,2,0.99,1.98
 2026-11-29,Hoffenheim,Augsburg,0,4,1.32,2.64
 2026-11-29,Dortmund,Leverkusen,1,2,1.32,2.31
+2026-11-29,Freiburg,RB Leipzig,2,2,0.99,1.98
 2026-12-04,Bayern Munich,Paderborn,1,0,2.64,1.98
-2026-12-05,Leverkusen,M'gladbach,3,1,3.3,1.65
 2026-12-05,Augsburg,FC Koln,2,0,2.31,0.99
 2026-12-05,Freiburg,Hoffenheim,1,1,2.31,0.66
+2026-12-05,Leverkusen,M'gladbach,3,1,3.3,1.65
+2026-12-05,RB Leipzig,Mainz,1,3,1.98,2.31
 2026-12-05,Union Berlin,Hamburg,1,2,1.32,1.98
 2026-12-05,Ein Frankfurt,Werder Bremen,2,1,1.32,1.32
-2026-12-05,RB Leipzig,Mainz,1,3,1.98,2.31
 2026-12-06,Schalke 04,Dortmund,0,1,0.99,0.66
 2026-12-06,Elversberg,Stuttgart,5,2,3.63,1.32
 2026-12-11,Hamburg,Schalke 04,1,3,2.31,0.99
 2026-12-12,Paderborn,Elversberg,1,4,1.32,2.97
-2026-12-12,Stuttgart,Union Berlin,2,1,2.97,0.33
 2026-12-12,Dortmund,Augsburg,4,2,2.31,1.98
-2026-12-12,FC Koln,RB Leipzig,4,1,2.97,2.64
+2026-12-12,Stuttgart,Union Berlin,2,1,2.97,0.33
 2026-12-12,M'gladbach,Ein Frankfurt,2,2,1.32,2.31
+2026-12-12,FC Koln,RB Leipzig,4,1,2.97,2.64
 2026-12-13,Mainz,Freiburg,1,4,1.98,2.97
 2026-12-13,Hoffenheim,Bayern Munich,3,1,2.97,0.66
 2026-12-13,Werder Bremen,Leverkusen,0,3,0.99,1.65
+2026-12-18,Bayern Munich,Werder Bremen,2,0,2.97,1.32
+2026-12-19,Augsburg,Paderborn,3,2,1.98,2.31
+2026-12-19,Elversberg,Hamburg,1,1,2.31,0.99
+2026-12-19,Leverkusen,Ein Frankfurt,4,1,2.31,0.99
+2026-12-19,Mainz,FC Koln,2,2,1.98,1.32
+2026-12-19,RB Leipzig,Dortmund,2,0,2.64,0.0
+2026-12-20,Freiburg,Stuttgart,2,1,2.64,1.65
+2026-12-20,Union Berlin,Hoffenheim,1,5,1.32,3.63
+2026-12-20,Schalke 04,M'gladbach,2,1,1.32,1.98

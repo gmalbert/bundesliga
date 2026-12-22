@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:43:10.410670+00:00",
-  "source_revision": "ee387c7370f0234730b57e83867abc1d42a072df",
+  "generated_at": "2026-12-22T14:51:33.225877+00:00",
+  "source_revision": "84f1bdfcb884558ae87c542925f8d9e251cb18dc",
   "league": {
     "key": "bundesliga",
     "display_name": "Bundesliga",
@@ -20,22 +20,22 @@
     "overview": {
       "url": "/data/overview.json",
       "bytes": 20982,
-      "sha256": "b9c3fa53ce2f1f964d2febb3824101a4c5ce977b2cdd92a5ef539eae4c4ccdeb"
+      "sha256": "72f338969e0153c858fd877adff4f8a5cbfb61e2c36ad70477a152120f3a5e4d"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 195011,
-      "sha256": "7da864ec9ce1b93d3457f0f02e9e20e0e9fc718b080e67da67ffd3adf5d22a14"
+      "bytes": 195138,
+      "sha256": "cebd9e7cef0ace977073844de4441b4822e696e1caf9dbccbed2d5053db1143b"
     },
     "standings": {
       "url": "/data/standings.json",
-      "bytes": 1954,
-      "sha256": "fe7461be87147eaf3af1a9878537e72945a7c6add78543f6bb7571cc62c688a6"
+      "bytes": 1956,
+      "sha256": "fa6b53fbdeb47361fff78912eaf390c858fa61f34215ea3149d21e6338e46584"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 791,
-      "sha256": "6d7f9ae0c17e1dd93c2193a5fb7923b577cef5b076f85c54c201cf1b929edb21"
+      "bytes": 794,
+      "sha256": "3a165f59eef27d45475e644bfad561325d51b758e57a91e131510ab373db6d25"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
@@ -45,7 +45,7 @@
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 449,
-      "sha256": "b5d9da04ffac471b7237a8d00e7080abfc99da61cd6e3835e519457a4b29326f"
+      "sha256": "3bae2d0e82b6052a1aae1b032269db7db706881c132d60c588999c3042e4151f"
     },
     "teams": {
       "url": "/data/teams.json",
