@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:43:08.561971+00:00",
-  "source_revision": "ff5ff3ebc8e18ccb53d4196b852fa5099800ce95",
+  "generated_at": "2026-12-25T14:35:37.393016+00:00",
+  "source_revision": "dcd39e10ef304f5f86a929f9b8bfab046f56daf2",
   "league": {
     "key": "bundesliga",
     "display_name": "Bundesliga",
@@ -20,12 +20,12 @@
     "overview": {
       "url": "/data/overview.json",
       "bytes": 20982,
-      "sha256": "e7826fd21baf3f3456c660fffca95747b24cd7fc83d363fb38a295d0e1542939"
+      "sha256": "7574d840faaca79a7b70b7ab23bd11191a3ece429d01ebcf5b8039160329379e"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 195132,
-      "sha256": "857b2704fcae11ae8750aeb36638f97ef4032670a2872a527217e0d7738b802e"
+      "bytes": 194908,
+      "sha256": "2934dbb5482bc39aa3253383c48a0aa71d7c8bb8e62e0fa6b00e4f34887553c8"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -45,7 +45,7 @@
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 449,
-      "sha256": "919eb97afeab9eed7340433a5cabe974ecf48793698f5a057f7d97ec0fbaf312"
+      "sha256": "9c031f94059cd8f9a45882ed73e083b054b0919c551f46b8c112ed8197eec860"
     },
     "teams": {
       "url": "/data/teams.json",
