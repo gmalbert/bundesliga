@@ -1,13 +1,13 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2027-01-08,Borussia Dortmund,Rainy,11.4,13.0,23.8,87.0
-2027-01-09,VfB Stuttgart,Rainy,2.9,3.82,19.2,84.0
-2027-01-09,1. FC Köln,N/A,,,,
-2027-01-09,Eintracht Frankfurt,Rainy,4.6,1.2,16.1,65.0
-2027-01-09,TSG 1899 Hoffenheim,Showers,3.0,2.6,21.3,84.0
-2027-01-09,SC Paderborn 07,Rainy,2.3,1.68,25.1,91.0
-2027-01-09,Borussia Mönchengladbach,N/A,,,,
-2027-01-10,SV Werder Bremen,N/A,,,,
-2027-01-10,Hamburger SV,N/A,,,,
+2027-01-08,Borussia Dortmund,Rainy,9.7,7.0,24.5,96.0
+2027-01-09,VfB Stuttgart,Rainy,7.6,4.2,16.0,76.0
+2027-01-09,1. FC Köln,Rainy,10.2,7.6,21.2,90.0
+2027-01-09,Eintracht Frankfurt,Rainy,8.6,7.6,22.9,97.0
+2027-01-09,TSG 1899 Hoffenheim,Rainy,7.4,5.4,25.3,90.0
+2027-01-09,SC Paderborn 07,Rainy,9.5,17.2,24.4,95.0
+2027-01-09,Borussia Mönchengladbach,Rainy,9.5,8.4,27.5,95.0
+2027-01-10,SV Werder Bremen,Rainy,3.7,3.55,39.8,64.0
+2027-01-10,Hamburger SV,Snowy,4.0,3.13,31.5,62.0
 2027-01-12,RB Leipzig,N/A,,,,
 2027-01-12,1. FSV Mainz 05,N/A,,,,
 2027-01-12,FC Augsburg,N/A,,,,
